@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MedAgenda — Início</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <span class="logo">🩺 MedAgenda</span>
+      <nav>
+        <a href="index.html">Médicos</a>
+        <a href="consultas.html">Minhas Consultas</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Encontre seu médico</h1>
+    <p class="subtitle">Busque por nome ou especialidade e agende sua consulta.</p>
+
+    <input
+      type="text"
+      id="busca"
+      class="input-busca"
+      placeholder="Buscar por nome ou especialidade..."
+    >
+
+    <div id="lista-medicos" class="grid-medicos">
+      <p class="loading">Carregando médicos...</p>
+    </div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

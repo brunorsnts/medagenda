@@ -1,0 +1,397 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f6f9;
+  color: #333;
+  min-height: 100vh;
+}
+
+.header {
+  background: #1a56a0;
+  color: white;
+  padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.header nav a {
+  color: rgba(255,255,255,0.85);
+  text-decoration: none;
+  margin-left: 24px;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.header nav a:hover {
+  color: white;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 24px;
+}
+
+h1 {
+  font-size: 1.8rem;
+  color: #1a56a0;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.input-busca {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-bottom: 28px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.input-busca:focus {
+  border-color: #1a56a0;
+}
+
+.grid-medicos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card-medico {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.card-medico:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+.card-medico .avatar {
+  font-size: 2.5rem;
+  margin-bottom: 4px;
+}
+
+.card-medico h3 {
+  font-size: 1.1rem;
+  color: #1a56a0;
+}
+
+.card-medico .especialidade {
+  font-size: 0.9rem;
+  color: #888;
+  margin-bottom: 4px;
+}
+
+.card-medico .info-extra {
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.btn-primary {
+  background: #1a56a0;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: background 0.2s;
+  margin-top: 8px;
+}
+
+.btn-primary:hover {
+  background: #1445808a;
+  background: #1446839e;
+  background: #134480;
+}
+
+.btn-secondary {
+  background: white;
+  color: #1a56a0;
+  border: 1px solid #1a56a0;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-top: 8px;
+  margin-left: 8px;
+  transition: background 0.2s;
+}
+
+.btn-secondary:hover {
+  background: #f0f4ff;
+}
+
+.btn-voltar {
+  display: inline-block;
+  color: #1a56a0;
+  text-decoration: none;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+}
+
+.card-detalhe {
+  background: white;
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  margin-bottom: 28px;
+}
+
+.card-detalhe .avatar-grande {
+  font-size: 4rem;
+  margin-bottom: 12px;
+}
+
+.card-detalhe h2 {
+  font-size: 1.5rem;
+  color: #1a56a0;
+  margin-bottom: 4px;
+}
+
+.card-detalhe .tag-especialidade {
+  display: inline-block;
+  background: #e8f0fb;
+  color: #1a56a0;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  margin-bottom: 16px;
+}
+
+.card-detalhe .contato {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 8px;
+}
+
+.form-card {
+  background: white;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  margin-bottom: 28px;
+  max-width: 520px;
+}
+
+.form-card h2 {
+  font-size: 1.2rem;
+  color: #1a56a0;
+  margin-bottom: 20px;
+}
+
+.form-card label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #444;
+  margin-top: 14px;
+  margin-bottom: 4px;
+}
+
+.form-card input,
+.form-card select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.form-card input:focus,
+.form-card select:focus {
+  border-color: #1a56a0;
+}
+
+.form-acoes {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.msg {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.msg.sucesso {
+  color: #1a7a3e;
+}
+
+.msg.erro {
+  color: #c0392b;
+}
+
+.lista-consultas {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.card-consulta {
+  background: white;
+  border-radius: 12px;
+  padding: 20px 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.card-consulta .info h3 {
+  font-size: 1rem;
+  color: #1a56a0;
+  margin-bottom: 4px;
+}
+
+.card-consulta .info p {
+  font-size: 0.88rem;
+  color: #666;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.badge.agendada {
+  background: #e6f4ea;
+  color: #1a7a3e;
+}
+
+.badge.cancelada {
+  background: #fdecea;
+  color: #c0392b;
+}
+
+.btn-cancelar-consulta {
+  background: none;
+  border: 1px solid #c0392b;
+  color: #c0392b;
+  padding: 6px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background 0.2s;
+}
+
+.btn-cancelar-consulta:hover {
+  background: #fdecea;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn-editar {
+  background: none;
+  border: 1px solid #1a56a0;
+  color: #1a56a0;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.82rem;
+  margin-right: 6px;
+  transition: background 0.2s;
+}
+
+.btn-editar:hover {
+  background: #e8f0fb;
+}
+
+.btn-excluir {
+  background: none;
+  border: 1px solid #c0392b;
+  color: #c0392b;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.82rem;
+  transition: background 0.2s;
+}
+
+.btn-excluir:hover {
+  background: #fdecea;
+}
+
+.card-acoes {
+  display: flex;
+  margin-top: 12px;
+}
+
+.select-filtro {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  margin-bottom: 20px;
+  margin-top: 6px;
+}
+
+.loading {
+  color: #888;
+  font-size: 0.95rem;
+}
+
+.vazio {
+  color: #aaa;
+  text-align: center;
+  margin-top: 40px;
+  font-size: 1rem;
+}

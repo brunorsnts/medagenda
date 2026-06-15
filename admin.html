@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MedAgenda — Admin</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <span class="logo">🩺 MedAgenda</span>
+      <nav>
+        <a href="index.html">Médicos</a>
+        <a href="consultas.html">Minhas Consultas</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="admin-header">
+      <div>
+        <h1>Gestão de Médicos</h1>
+        <p class="subtitle">Cadastre e gerencie os médicos da clínica.</p>
+      </div>
+      <button id="btn-novo" class="btn-primary">+ Novo Médico</button>
+    </div>
+
+    <div id="form-medico" class="form-card" style="display:none">
+      <h2 id="form-titulo">Novo Médico</h2>
+      <input type="hidden" id="med-id">
+
+      <label for="med-nome">Nome</label>
+      <input type="text" id="med-nome" placeholder="Dr. Nome Sobrenome">
+
+      <label for="med-especialidade">Especialidade</label>
+      <input type="text" id="med-especialidade" placeholder="Ex: Cardiologista">
+
+      <label for="med-email">E-mail</label>
+      <input type="email" id="med-email" placeholder="email@clinica.com">
+
+      <label for="med-telefone">Telefone</label>
+      <input type="text" id="med-telefone" placeholder="(21) 99999-9999">
+
+      <div class="form-acoes">
+        <button id="btn-salvar" class="btn-primary">Salvar</button>
+        <button id="btn-cancelar" class="btn-secondary">Cancelar</button>
+      </div>
+      <p id="msg-admin" class="msg"></p>
+    </div>
+
+    <div id="lista-admin" class="grid-medicos"></div>
+  </main>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

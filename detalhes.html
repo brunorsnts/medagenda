@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MedAgenda — Detalhes do Médico</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <span class="logo">🩺 MedAgenda</span>
+      <nav>
+        <a href="index.html">Médicos</a>
+        <a href="consultas.html">Minhas Consultas</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <a href="index.html" class="btn-voltar">← Voltar</a>
+
+    <div id="detalhe-medico" class="card-detalhe">
+      <p class="loading">Carregando...</p>
+    </div>
+
+    <div id="form-agendamento" class="form-card" style="display:none">
+      <h2>Agendar Consulta</h2>
+
+      <label for="paciente">Seu nome completo</label>
+      <input type="text" id="paciente" placeholder="Digite seu nome">
+
+      <label for="data">Data</label>
+      <input type="date" id="data">
+
+      <label for="hora">Horário</label>
+      <select id="hora">
+        <option value="">Selecione</option>
+        <option>08:00</option>
+        <option>09:00</option>
+        <option>10:00</option>
+        <option>11:00</option>
+        <option>14:00</option>
+        <option>15:00</option>
+        <option>16:00</option>
+      </select>
+
+      <button id="btn-agendar" class="btn-primary">Confirmar Agendamento</button>
+      <p id="msg-agendamento" class="msg"></p>
+    </div>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/detalhes.js"></script>
+</body>
+</html>
